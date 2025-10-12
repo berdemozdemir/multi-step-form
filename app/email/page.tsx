@@ -42,6 +42,8 @@ const EmailPage = () => {
   });
 
   useEffect(() => {
+    if (!useFormStore.persist.hasHydrated) return;
+
     if (!firstName || !lastName) redirect(paths.name);
   }, [firstName, lastName]);
 

@@ -21,6 +21,8 @@ const ResultPage = () => {
   } = useFormStore();
 
   useEffect(() => {
+    if (!useFormStore.persist.hasHydrated) return;
+
     if (!firstName || !lastName || !email || !userName || !password)
       router.push(paths.name);
   }, [firstName, lastName, email, userName, password, router]);

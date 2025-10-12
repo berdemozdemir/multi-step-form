@@ -41,6 +41,8 @@ const PasswordPage = () => {
   });
 
   useEffect(() => {
+    if (!useFormStore.persist.hasHydrated) return;
+
     if (!email) redirect(paths.name);
   }, [email]);
 

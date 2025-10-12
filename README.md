@@ -10,7 +10,7 @@ This project demonstrates form validation, step-based navigation, and state pers
 
 ---
 
-## 🧰 Tech Stack
+## Tech Stack
 
 - **Framework:** Next.js (App Router)
 - **Language:** TypeScript
@@ -25,7 +25,7 @@ This project demonstrates form validation, step-based navigation, and state pers
 
 You can visit the deployed app here: [https://multi-step-form-cyan.vercel.app](https://multi-step-form-cyan.vercel.app)
 
-## 📦 Getting Started
+## Getting Started
 
 1. **Install dependencies:**
    ```sh
