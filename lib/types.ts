@@ -3,7 +3,10 @@ import { formSchema } from './schema';
 
 export type FormSchema = z.infer<typeof formSchema>;
 
-export type FormNameSchema = Pick<FormSchema, 'firstName' | 'lastName'>;
+export type FormNameSchema = Pick<
+  FormSchema,
+  'firstName' | 'lastName' | 'birthDate'
+>;
 
 export type FormEmailSchema = Pick<FormSchema, 'email' | 'userName'>;
 

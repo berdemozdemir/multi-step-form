@@ -12,6 +12,8 @@ export const formSchema = z.object({
     .string()
     .min(3, { message: 'Last name must be at least 3 characters' }),
 
+  birthDate: z.string().min(1),
+
   email: z.email(),
 
   userName: z
@@ -31,6 +33,7 @@ export const formSchema = z.object({
 export const formNameSchema = formSchema.pick({
   firstName: true,
   lastName: true,
+  birthDate: true,
 });
 
 export const formEmailSchema = formSchema.pick({

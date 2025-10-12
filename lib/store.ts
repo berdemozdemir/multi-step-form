@@ -5,6 +5,7 @@ import { FormSchema } from './types';
 const initialState = {
   firstName: '',
   lastName: '',
+  birthDate: '',
   email: '',
   userName: '',
   password: '',
