@@ -51,11 +51,11 @@ const EmailPage = () => {
         <form className='space-y-4' onSubmit={submitForm}>
           <FormField
             control={form.control}
-            name='email'
+            name='userName'
             render={({ field }) => (
               <FormItem>
                 <FormControl>
-                  <CustomFormInput label='Email' {...field} />
+                  <CustomFormInput label='Username' {...field} />
                 </FormControl>
 
                 <FormMessage />
@@ -65,11 +65,11 @@ const EmailPage = () => {
 
           <FormField
             control={form.control}
-            name='userName'
+            name='email'
             render={({ field }) => (
               <FormItem>
                 <FormControl>
-                  <CustomFormInput label='Username' {...field} />
+                  <CustomFormInput label='Email' {...field} />
                 </FormControl>
 
                 <FormMessage />

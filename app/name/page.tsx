@@ -17,6 +17,7 @@ import { useFormStore } from '@/lib/store';
 import { FormNameSchema } from '@/lib/types';
 import { RegisterContainer } from '@/components/RegisterContainer';
 import { CustomFormInput } from '@/components/ui/CustomFormInput';
+import { DatePicker } from '@/components/DatePicker';
 
 const NamePage = () => {
   const router = useRouter();
@@ -28,13 +29,15 @@ const NamePage = () => {
     defaultValues: {
       firstName,
       lastName,
+      birthDate: new Date().toDateString(),
     },
   });
 
   const submitForm = form.handleSubmit((data) => {
     setData({
-      firstName: data.firstName || '',
-      lastName: data.lastName || '',
+      firstName: data.firstName,
+      lastName: data.lastName,
+      birthDate: data.birthDate,
     });
 
     console.log(useFormStore.getState());
@@ -67,6 +70,19 @@ const NamePage = () => {
               <FormItem>
                 <FormControl>
                   <CustomFormInput label='Last Name' {...field} />
+                </FormControl>
+                <FormMessage />
+              </FormItem>
+            )}
+          />
+
+          <FormField
+            control={form.control}
+            name='birthDate'
+            render={({ field }) => (
+              <FormItem>
+                <FormControl>
+                  <DatePicker value={field.value} onChange={field.onChange} />
                 </FormControl>
                 <FormMessage />
               </FormItem>
